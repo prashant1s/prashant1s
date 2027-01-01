@@ -15,7 +15,7 @@ I build tools for people on both sides of a screen. That’s the thread between 
 
 | Project | What I built |
 | :--- | :--- |
-| **Virtual UI**<br>[npm package ↗](https://www.npmjs.com/package/virtual-ui-lib) | **15+ reusable React components**, from OTP inputs to charts. The companion playground lets developers edit an example and see it update in the browser. |
+| **Jiya JR Storefront**<br>[Live shop](https://ecomm-sigma-three.vercel.app/shop) · [Source](https://github.com/prashant1s/ecomm) | I built a Next.js storefront where customers can browse collections, add products to their cart, and make bulk-order enquiries. The team manages product details in Sanity Studio. |
 | **AI Exam Proctoring**<br>[Source ↗](https://github.com/prashant1s/exam-monitoring) · [Live app ↗](https://exam-monitor-pi.vercel.app/) | A timed exam platform with **live proctor alerts**. TensorFlow.js and MediaPipe analyze video in the browser at five frames per second, and Socket.IO delivers flagged events to the dashboard. |
 | **Chat App**<br>[Source](https://github.com/prashant1s/realtime-chat-app) | A one-to-one messaging app built with React and Express. Users can send text and photos, then reopen a conversation to see its history. MongoDB stores messages and Cloudinary hosts the images. |
 
