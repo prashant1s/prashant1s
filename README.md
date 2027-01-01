@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.png" width="100%" alt="Prashant Singh · Full-stack developer in New Delhi, India" />
+  <img src="https://raw.githubusercontent.com/prashant1s/prashant1s/main/assets/orbital-knot.gif" width="100%" alt="Prashant Singh · Full-stack developer in New Delhi, India" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@ I build tools for people on both sides of a screen. That’s the thread between 
 | :--- | :--- |
 | **Virtual UI**<br>[npm package ↗](https://www.npmjs.com/package/virtual-ui-lib) | **15+ reusable React components**, from OTP inputs to charts. The companion playground lets developers edit an example and see it update in the browser. |
 | **AI Exam Proctoring**<br>[Source ↗](https://github.com/prashant1s/exam-monitoring) · [Live app ↗](https://exam-monitor-pi.vercel.app/) | A timed exam platform with **live proctor alerts**. TensorFlow.js and MediaPipe analyze video in the browser at five frames per second, and Socket.IO delivers flagged events to the dashboard. |
-| **News Text Classifier**<br>[Source ↗](https://github.com/prashant1s/fake-news-detectionpy) | Paste an article into a Streamlit app to see how a trained Python model classifies it. The app cleans the text and converts it into numerical features before running the prediction. |
+| **Chat App**<br>[Source](https://github.com/prashant1s/realtime-chat-app) | A one-to-one messaging app built with React and Express. Users can send text and photos, then reopen a conversation to see its history. MongoDB stores messages and Cloudinary hosts the images. |
 
 ## Client work
 
