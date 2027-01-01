@@ -15,7 +15,7 @@ I build tools for people on both sides of a screen. That’s the thread between 
 
 | Project | What I built |
 | :--- | :--- |
-| **Jiya JR Storefront**<br>[Live shop](https://ecomm-sigma-three.vercel.app/shop) · [Source](https://github.com/prashant1s/ecomm) | I built a Next.js storefront where customers can browse collections, add products to their cart, and make bulk-order enquiries. The team manages product details in Sanity Studio. |
+| **TenLabs Prep**<br>[Source](https://github.com/prashant1s/tenlabs) | I built a Next.js study library for campus placements. Students can pick a company, follow its suggested reading order, and practise with mock interview prompts. |
 | **AI Exam Proctoring**<br>[Source ↗](https://github.com/prashant1s/exam-monitoring) · [Live app ↗](https://exam-monitor-pi.vercel.app/) | A timed exam platform with **live proctor alerts**. TensorFlow.js and MediaPipe analyze video in the browser at five frames per second, and Socket.IO delivers flagged events to the dashboard. |
 | **Chat App**<br>[Source](https://github.com/prashant1s/realtime-chat-app) | A one-to-one messaging app built with React and Express. Users can send text and photos, then reopen a conversation to see its history. MongoDB stores messages and Cloudinary hosts the images. |
 
