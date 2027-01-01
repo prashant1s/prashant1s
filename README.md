@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/prashant1s/prashant1s/main/assets/orbital-knot.gif" width="100%" alt="Prashant Singh · Full-stack developer in New Delhi, India" />
+  <img src="https://raw.githubusercontent.com/prashant1s/prashant1s/main/assets/studio-terminal.gif" width="100%" alt="Prashant Singh · Full-stack developer in New Delhi, India" />
 </p>
 
 <p align="center">
